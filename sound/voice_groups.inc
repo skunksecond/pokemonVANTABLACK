@@ -61,6 +61,7 @@
 .include "sound/voicegroups/keysplits/bw_73.inc"
 .include "sound/voicegroups/keysplits/bw_87.inc"
 .include "sound/voicegroups/keysplits/bw_90.inc"
+.include "sound/voicegroups/keysplits/bw_driftveil_40.inc"
 .include "sound/voicegroups/keysplits/n_final_17.inc"
 .include "sound/voicegroups/keysplits/n_final_63.inc"
 .include "sound/voicegroups/keysplits/bw2_bell.inc"

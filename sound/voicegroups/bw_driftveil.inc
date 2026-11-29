@@ -40,7 +40,7 @@ voice_group bw_driftveil
 	voice_directsound 60, 0, DirectSoundWaveData_poketheme_22, 255, 0, 255, 165
 	voice_keysplit voicegroup_bw_39_keysplit, keysplit_bw_keysplit_39
 	voice_keysplit voicegroup_bw_40_keysplit, keysplit_bw_keysplit_40
-	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_keysplit voicegroup_bw_driftveil_40, keysplit_bw_driftveil_40
 	voice_keysplit voicegroup_bw_42_keysplit, keysplit_bw_keysplit_42
 	voice_keysplit voicegroup_bw_43_keysplit, keysplit_bw_keysplit_43
 	voice_keysplit voicegroup_bw_44_keysplit, keysplit_bw_keysplit_44

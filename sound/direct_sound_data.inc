@@ -10210,3 +10210,15 @@ DirectSoundWaveData_mistralton_10::
 	.align 2
 DirectSoundWaveData_route2_27::
 	.incbin "sound/direct_sound_samples/route2_27.bin"
+
+	.align 2
+DirectSoundWaveData_driftveil_24::
+	.incbin "sound/direct_sound_samples/driftveil_24.bin"
+
+	.align 2
+DirectSoundWaveData_driftveil_25::
+	.incbin "sound/direct_sound_samples/driftveil_25.bin"
+
+	.align 2
+DirectSoundWaveData_driftveil_26::
+	.incbin "sound/direct_sound_samples/driftveil_26.bin"

@@ -137,6 +137,11 @@ keysplit bw_keysplit_39, 0
     split 1, 74
     split 2, 128
 
+keysplit bw_driftveil_40, 0
+    split 0, 48
+    split 1, 57
+    split 2, 127
+
 keysplit bw_keysplit_40, 0
     split 0, 48
     split 1, 127
