@@ -1,0 +1,7 @@
+mapscripts ProtagHouse2F {
+    MAP_SCRIPT_ON_RESUME: ProtagHouse2F_OnResume
+	MAP_SCRIPT_ON_FRAME_TABLE[
+
+    ]
+    
+}

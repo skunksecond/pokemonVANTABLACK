@@ -158,21 +158,22 @@ ProtagHouse2F_EventScript_RivalsPick::
 @ ---------------------------------------------------------------- battle 1: Bianca
 
 ProtagHouse2F_EventScript_BiancaBattle_VsSnivy::
-	trainerbattle_earlyrival TRAINER_BIANCA_VS_SNIVY_NUVEMA_TOWN, RIVAL_BATTLE_HEAL_AFTER, ProtagHouse2F_Text_37, gText_EmptyString2
-	goto ProtagHouse2F_EventScript_AfterBiancaBattle
+	trainerbattle_earlyrival TRAINER_BIANCA_VS_SNIVY_NUVEMA_TOWN, RIVAL_BATTLE_HEAL_AFTER, ProtagHouse2F_Text_37, ProtagHouse2F_Text_38
+	goto ProtagHouse2F_EventScript_RoomTrashed
 
 ProtagHouse2F_EventScript_BiancaBattle_VsTepig::
-	trainerbattle_earlyrival TRAINER_BIANCA_VS_TEPIG_NUVEMA_TOWN, RIVAL_BATTLE_HEAL_AFTER, ProtagHouse2F_Text_37, gText_EmptyString2
-	goto ProtagHouse2F_EventScript_AfterBiancaBattle
+	trainerbattle_earlyrival TRAINER_BIANCA_VS_TEPIG_NUVEMA_TOWN, RIVAL_BATTLE_HEAL_AFTER, ProtagHouse2F_Text_37, ProtagHouse2F_Text_38
+	goto ProtagHouse2F_EventScript_RoomTrashed
 
 ProtagHouse2F_EventScript_BiancaBattle_VsOshawott::
-	trainerbattle_earlyrival TRAINER_BIANCA_VS_OSHAWOTT_NUVEMA_TOWN, RIVAL_BATTLE_HEAL_AFTER, ProtagHouse2F_Text_37, gText_EmptyString2
-	goto ProtagHouse2F_EventScript_AfterBiancaBattle
+	trainerbattle_earlyrival TRAINER_BIANCA_VS_OSHAWOTT_NUVEMA_TOWN, RIVAL_BATTLE_HEAL_AFTER, ProtagHouse2F_Text_37, ProtagHouse2F_Text_38
+	goto ProtagHouse2F_EventScript_RoomTrashed
 
-ProtagHouse2F_EventScript_AfterBiancaBattle::
+/* ProtagHouse2F_EventScript_AfterBiancaBattle::
 	goto_if_eq VAR_RESULT, FALSE, ProtagHouse2F_EventScript_RoomTrashed
 	msgbox ProtagHouse2F_Text_38, MSGBOX_DEFAULT
 	goto ProtagHouse2F_EventScript_RoomTrashed
+*/
 
 ProtagHouse2F_EventScript_RoomTrashed::
 	setvar VAR_PROTAG_INTRO_STATE, 3
